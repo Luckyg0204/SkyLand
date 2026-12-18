@@ -1,0 +1,24 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <!-- <form method="GET" action="/listing/new">
+        <button>create new listing</button>
+    </form> -->
+    <div class="listing-grid">
+    <%for(let data of allListing){%>
+    <a href="/listings/<%=data.id%>" class="card_extra_eff">
+    <div class="card h-100" >
+        <div class="card-body">
+            <img src="<%= data.image.url %>" class="card-img listing-image" alt="<%= data.title %>" style="height:20rem;">
+            <div class="card-img-overlay"></div>
+            <h5 class="mt-2 mb-0"><b><%=data.title%></b></h5>
+            <p class="card-text fg-2">&#x20B9;<%=data.price.toLocaleString("en-in")%> /night</p>
+            <small class="fg-3">Last updated 3 mins ago</small>
+        </div>
+        
+    </div>
+    </a>
+    <%}%>
+    </div>
+</body>
+
+

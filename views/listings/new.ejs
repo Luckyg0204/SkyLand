@@ -1,0 +1,21 @@
+<%layout("/layouts/boilerplate")%>
+    <body>
+        <h3>Add new listing</h3>
+        <form method="Post" action="/listings">
+            <input placeholder="enter title" name="listing[title]" type="text" required>
+            <br><br>
+            <textarea placeholder="description" name="listing[description]"></textarea>
+            <br><br>
+            <input placeholder="enter image URL" name="listing[image][url]" type="url">
+            <br><br>
+            <input placeholder="enter price" name="listing[price]" type="number">
+            <br><br>
+            <input placeholder="enter location" name="listing[location]" type="text">
+            <br><br>
+            <input placeholder="enter country" name="listing[country]" type="text">
+            <br><br>
+            <button>Add</button>
+            
+        </form>
+    </body>
+
