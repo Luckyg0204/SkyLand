@@ -13,7 +13,7 @@ const  listningSchema = new mongoose.Schema({
     },
     url: {
         type: String,
-        default: "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?auto=format&fit=crop&w=1200&q=80"
+        default: "https://images.unsplash.com/photo-1776755497429-842cdc93c355?q=80&w=1674&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
     },
     price: Number,
